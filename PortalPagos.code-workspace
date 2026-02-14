@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "path": "backend" },
+    { "path": "frontend" },
+    { "path": "docs" },
+    { "path": "scripts" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.eol": "\n"
+  }
+}
